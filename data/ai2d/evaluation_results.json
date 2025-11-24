@@ -1,0 +1,10 @@
+{
+  "model": "clip-ai2d-finetuned",
+  "caption_source": "llava-enhanced",
+  "test_questions": 75,
+  "metrics": {
+    "hit_rate_at_k": 0.48,
+    "mrr": 0.35155555555555557,
+    "total_questions": 75
+  }
+}
