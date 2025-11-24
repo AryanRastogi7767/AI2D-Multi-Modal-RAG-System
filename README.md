@@ -6,7 +6,11 @@
 ![Hit@5](https://img.shields.io/badge/Hit%405-98.9%25-brightgreen)
 
 > **A state-of-the-art Retrieval-Augmented Generation (RAG) system purpose-built for scientific diagram understanding.**
-
+---
+**Team Members:**
+- Aryan Rastogi - MT2024026
+- Harshal Gujarathi - MT2024055
+- Mohit Sharma - MT2024091
 ---
 
 ## 🚀 Executive Summary
